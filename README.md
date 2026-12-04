@@ -27,10 +27,6 @@ To rebase an existing atomic Fedora installation to the latest build:
   sudo bootc status
   ```
 
-The `latest` tag will automatically point to the latest build.
-That build will still always use the Fedora version specified in the recipe file,
-so you won't get accidentally updated to the next major version.
-
 ## Image Upgrades
 
 ### Minor Versions
@@ -45,6 +41,20 @@ When changing major versions, perfor the following steps:
 - Everything from the Minor Versions list
 - Also edit `alt-tags` list in recipes
 - Edit `build.yml` bluebuild job so tags can be generated
+
+## Tags
+
+Crane is set up during CI builds to include additional tags in the resulting image.
+The following tags are created:
+
+- latest
+- git_hash (dbb8adc)
+- major Fedora version (45)
+- date of build (20261204)
+
+The `latest` tag will automatically point to the latest build.
+That build will still always use the Fedora version specified in the recipe file,
+so you won't get accidentally get updated to the next major version.
 
 ## ISO
 
