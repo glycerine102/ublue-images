@@ -25,10 +25,10 @@ jobs:
         include:
           - recipe: kinoite.yml
             image: plasma-desktop
-            fedora: "44"
+            fedora: "45"
           - recipe: thinkpad.yml
             image: thinkpad-laptop
-            fedora: "44"
+            fedora: "45"
 
     steps:
       - name: Build custom image
