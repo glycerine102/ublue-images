@@ -31,6 +31,21 @@ The `latest` tag will automatically point to the latest build.
 That build will still always use the Fedora version specified in the recipe file,
 so you won't get accidentally updated to the next major version.
 
+## Image Upgrades
+
+### Minor Versions
+
+For minor version Fedora upgrades,
+it is only necessary to bump the `image-version` key in the main recipe files.
+
+### Major Versions
+
+When changing major versions, perfor the following steps:
+
+- Everything from the Minor Versions list
+- Also edit `alt-tags` list in recipes
+- Edit `build.yml` bluebuild job so tags can be generated
+
 ## ISO
 
 If built on Fedora Atomic, you can generate an offline ISO with the instructions available
