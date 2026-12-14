@@ -1,1 +1,1 @@
-ACTION=="add", SUBSYSTEM=="video4linux", ATTRS{idVendor}=="046d", ATTRS{idProduct}=="08e5", RUN+="/usr/bin/v4l2-ctl -d /dev/video0 -c focus_automatic_continuous=0", RUN+="/usr/bin/v4l2-ctl -d /dev/video0 -c focus_absolute=35"
+ACTION=="add", SUBSYSTEM=="video4linux", KERNEL=="video*", ATTRS{idVendor}=="046d", ATTRS{idProduct}=="08e5", ENV{ID_V4L_CAPABILITIES}=="*:capture:*", RUN+="/usr/bin/v4l2-ctl -d $devnode -c focus_automatic_continuous=0,focus_absolute=35"
