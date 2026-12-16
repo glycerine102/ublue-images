@@ -8,7 +8,7 @@ description: Customized Fedora KDE Atomic
 
 # the base image to build on top of (FROM) and the version tag to use
 base-image: ghcr.io/glycerine102/kinoite-zfs
-image-version: "20261204"
+image-version: "20261216"
 alt-tags:
   - "45"
 platforms:
