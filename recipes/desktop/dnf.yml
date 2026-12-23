@@ -31,7 +31,7 @@ modules:
             - 8bitdo-udev-rules
 
         # productivity
-        - https://github.com/cjpais/Handy/releases/download/v0.9.8/Handy-0.9.8-1.x86_64.rpm
+        - https://github.com/cjpais/Handy/releases/download/v0.10.3/Handy-0.10.3-1.x86_64.rpm
         - wtype
 
         # system
