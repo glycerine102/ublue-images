@@ -1,0 +1,4 @@
+# Grant the active seat user access to all Keychron (vendor 0x3434) HID
+# devices, needed by Keychron Launcher (WebHID) to configure keyboards,
+# mice and receivers.
+SUBSYSTEM=="hidraw", ATTRS{idVendor}=="3434", TAG+="uaccess"
