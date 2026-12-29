@@ -7,6 +7,7 @@ modules:
       enabled:
         - input-remapper.service
         - lactd.service
+        - netbird.service
         - sanoid.timer
         - sshd.service
         - tailscaled.service
